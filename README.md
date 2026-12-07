@@ -14,7 +14,7 @@ I like owning features end to end, from the data model and API to the screens pe
 
 ### 🤖 AI-assisted development
 
-AI enthusiast working daily with Anthropic and OpenAI models and agents, Cursor for AI-integrated development, and CodeRabbit for code review. Together they help me ship faster while keeping every change to a high standard.
+AI enthusiast working daily with AI models, Cursor for AI-integrated development, and CodeRabbit for code review. Together they help me ship faster while keeping every change to a high standard.
 
 ### 📍 About
 
